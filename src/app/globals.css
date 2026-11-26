@@ -768,3 +768,42 @@ button:disabled{cursor:not-allowed}
   .rivo-tutor-trigger { right: 19px !important; bottom: 20px !important; }
   .rivo-tutor-panel { right: 12px !important; }
 }
+
+.rivo-tutor-trigger {
+  display: grid !important;
+  justify-items: center;
+  align-content: end;
+  gap: 4px !important;
+  width: 112px !important;
+  height: auto !important;
+  border: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.rivo-tutor-trigger::before { display: none !important; }
+
+.rivo-tutor-trigger > span.companion-caption {
+  display: grid !important;
+  position: static !important;
+  gap: 2px;
+  width: 100% !important;
+  height: auto !important;
+  padding: 5px 6px 6px !important;
+  clip: auto !important;
+  clip-path: none;
+  border: 1px solid #577598;
+  border-radius: 10px;
+  background: #142943 !important;
+  color: #edf5ff !important;
+  white-space: normal !important;
+  text-align: center;
+  line-height: 1.2;
+  box-shadow: 0 3px 10px #17223517;
+}
+
+.rivo-tutor-trigger > .companion-caption strong,
+.rivo-tutor-trigger > .companion-caption small { color: inherit; text-align: center; }
+.rivo-tutor-trigger > .companion-caption strong { font-size: 13px !important; font-weight: 750; }
+.rivo-tutor-trigger > .companion-caption small { display: block; font-size: 10px; }
+.rivo-tutor-panel { bottom: 162px !important; height: min(640px, calc(100dvh - 178px)); max-height: calc(100dvh - 178px) !important; }
