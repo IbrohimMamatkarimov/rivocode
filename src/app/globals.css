@@ -743,18 +743,20 @@ button:disabled{cursor:not-allowed}
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .rivo-tutor-trigger[aria-expanded=false] .rivo-byte-art { animation: rivo-byte-idle 4s ease-in-out infinite; }
-  .rivo-tutor-trigger[aria-expanded=false]:focus-visible .rivo-byte-art { animation: rivo-byte-greet .85s ease-in-out; }
+  .rivo-tutor-trigger[aria-expanded=false] .rivo-byte-art { animation: rivo-byte-idle 2.15s ease-in-out infinite; }
+  .rivo-tutor-trigger[aria-expanded=false]:focus-visible .rivo-byte-art { animation: rivo-byte-greet 1.15s ease-in-out infinite; }
   @media (hover: hover) {
-    .rivo-tutor-trigger[aria-expanded=false]:hover .rivo-byte-art { animation: rivo-byte-greet .85s ease-in-out; }
+    .rivo-tutor-trigger[aria-expanded=false]:hover .rivo-byte-art { animation: rivo-byte-greet 1.15s ease-in-out infinite; }
   }
 }
 
 @keyframes rivo-byte-idle {
-  0%, 19%, 73%, 100% { translate: 0 0; scale: 1; }
-  25% { translate: 0 2px; scale: 1.08 .9; }
-  40% { translate: 2px -13px; scale: .96 1.05; }
-  57% { translate: 0 2px; scale: 1.07 .92; }
+  0%, 100% { translate: 0 0; rotate: 0deg; scale: 1; }
+  16% { translate: 0 3px; rotate: -5deg; scale: 1.09 .87; }
+  36% { translate: 4px -24px; rotate: 14deg; scale: .94 1.09; }
+  51% { translate: -3px -13px; rotate: -9deg; scale: 1; }
+  69% { translate: 0 3px; rotate: 0deg; scale: 1.1 .87; }
+  83% { translate: 0 -6px; rotate: 0deg; scale: .98 1.04; }
 }
 
 @keyframes rivo-byte-greet {
